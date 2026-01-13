@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 6 Months Journey 💕 | Since July 22, 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="love-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-heart">💖</span>
+                Since 22/07/2025
+                <span class="logo-heart">💖</span>
+            </div>
+            <div class="nav-links">
+                <a href="#timeline" class="nav-link"><i class="fas fa-history"></i> Timeline</a>
+                <a href="#memories" class="nav-link"><i class="fas fa-images"></i> Photos</a>
+                <a href="#milestones" class="nav-link"><i class="fas fa-star"></i> Milestones</a>
+                <a href="#counter" class="nav-link"><i class="fas fa-calendar-heart"></i> Counter</a>
+            </div>
+            <button id="celebration-btn" class="celebration-btn">
+                <i class="fas fa-sparkles"></i> Celebrate 6 Months!
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero with Countdown -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="date-badge">
+                <i class="fas fa-calendar-alt"></i>
+                July 22, 2025 → Today
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">6 Beautiful Months</span>
+                <span class="title-line">With You</span>
+            </h1>
+            <div class="hero-subtitle">
+                <p>From our first talk to forever</p>
+            </div>
+            
+            <!-- Time Together Counter -->
+            <div class="time-together">
+                <div class="time-box">
+                    <div class="time-number" id="days-together">180</div>
+                    <div class="time-label">Days</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-box">
+                    <div class="time-number" id="hours-together">4,320</div>
+                    <div class="time-label">Hours</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-box">
+                    <div class="time-number" id="minutes-together">259,200</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-box">
+                    <div class="time-number" id="seconds-together">15,552,000</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <button id="memory-btn" class="glow-btn">
+                    <i class="fas fa-brain"></i> Relive Our Memories
+                </button>
+                <button id="dates-btn" class="glow-btn">
+                    <i class="fas fa-calendar-star"></i> See All Dates
+                </button>
+            </div>
+        </div>
+        <div class="floating-dates">
+            <span class="date-bubble">22/07</span>
+            <span class="date-bubble">17/12</span>
+            <span class="date-bubble">01/09</span>
+            <span class="date-bubble">07/09</span>
+        </div>
+    </header>
+
+    <!-- Interactive Timeline -->
+    <section id="timeline" class="timeline-section">
+        <div class="section-header">
+            <h2><i class="fas fa-road"></i> Our Journey Timeline</h2>
+            <p class="section-subtitle">Click on each date to relive the moment</p>
+        </div>
+        
+        <div class="timeline-container">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item" data-date="22/07/2025" onclick="showDateDetails(1)">
+                <div class="timeline-marker">
+                    <div class="marker-circle"></div>
+                    <div class="marker-date">22 JUL</div>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">First Conversation 💬</h3>
+                    <div class="timeline-details">
+                        <p><i class="fas fa-clock"></i> The day it all began</p>
+                        <p><i class="fas fa-heart-circle"></i> Our very first messages</p>
+                        <p><i class="fas fa-sparkles"></i> When I first heard your voice</p>
+                    </div>
+                    <button class="timeline-btn" onclick="shareMemory('firstTalk')">
+                        <i class="fas fa-share"></i> Share this memory
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item" data-date="17/12/2025" onclick="showDateDetails(2)">
+                <div class="timeline-marker">
+                    <div class="marker-circle"></div>
+                    <div class="marker-date">17 DEC</div>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">First Meet 👫</h3>
+                    <div class="timeline-details">
+                        <p><i class="fas fa-map-marker-alt"></i> The moment we met in person</p>
+                        <p><i class="fas fa-eye"></i> Seeing your smile for the first time</p>
+                        <p><i class="fas fa-hug"></i> That first hug that felt like home</p>
+                    </div>
+                    <div class="memory-tags">
+                        <span class="tag">Nervous</span>
+                        <span class="tag">Excited</span>
+                        <span class="tag">Unforgettable</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item" data-date="01/09/2025" onclick="showDateDetails(3)">
+                <div class="timeline-marker">
+                    <div class="marker-circle"></div>
+                    <div class="marker-date">01 SEP</div>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">First "I Love You" 💕</h3>
+                    <div class="timeline-details">
+                        <p><i class="fas fa-heartbeat"></i> The day our hearts spoke</p>
+                        <p><i class="fas fa-comment-heart"></i> Those three magical words</p>
+                        <p><i class="fas fa-infinity"></i> When everything changed forever</p>
+                    </div>
+                    <div class="love-quote">
+                        "The first time you said you love me, my world became complete."
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Timeline Item 4 -->
+            <div class="timeline-item" data-date="07/09/2025" onclick="showDateDetails(4)">
+                <div class="timeline-marker">
+                    <div class="marker-circle"></div>
+                    <div class="marker-date">07 SEP</div>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">Official Confession 💌</h3>
+                    <div class="timeline-details">
+                        <p><i class="fas fa-ring"></i> Making it official</p>
+                        <p><i class="fas fa-handshake-heart"></i> Promising to be together</p>
+                        <p><i class="fas fa-calendar-plus"></i> The start of "us"</p>
+                    </div>
+                    <button class="timeline-btn" onclick="celebrateConfession()">
+                        <i class="fas fa-champagne-glasses"></i> Celebrate This Day!
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Timeline Item 5 - Today -->
+            <div class="timeline-item today" data-date="Today" onclick="showDateDetails(5)">
+                <div class="timeline-marker">
+                    <div class="marker-circle today-circle"></div>
+                    <div class="marker-date">NOW</div>
+                </div>
+                <div class="timeline-content">
+                    <h3 class="timeline-title">6 Months Together 🎉</h3>
+                    <div class="timeline-details">
+                        <p><i class="fas fa-trophy"></i> Half a year of love</p>
+                        <p><i class="fas fa-growth"></i> Growing stronger every day</p>
+                        <p><i class="fas fa-heart-circle-plus"></i> Still falling for you</p>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-label">6 months down, forever to go!</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 50%"></div>
+                        </div>
+                        <div class="progress-stats">
+                            <span>6/12 months</span>
+                            <span>50% to 1 year!</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Date Calculator -->
+    <section class="date-calculator">
+        <div class="section-header">
+            <h2><i class="fas fa-calculator"></i> Our Date Calculator</h2>
+            <p>See how long ago each special moment was</p>
+        </div>
+        
+        <div class="calculator-grid">
+            <div class="calc-card">
+                <div class="calc-icon">💬</div>
+                <h3>First Talk</h3>
+                <div class="calc-date">22/07/2025</div>
+                <div class="calc-result" id="first-talk-days">Loading...</div>
+                <button class="calc-btn" onclick="calculateDays('22/07/2025')">
+                    Calculate Days
+                </button>
+            </div>
+            
+            <div class="calc-card">
+                <div class="calc-icon">👫</div>
+                <h3>First Meet</h3>
+                <div class="calc-date">17/12/2025</div>
+                <div class="calc-result" id="first-meet-days">Loading...</div>
+                <button class="calc-btn" onclick="calculateDays('17/12/2025')">
+                    Calculate Days
+                </button>
+            </div>
+            
+            <div class="calc-card">
+                <div class="calc-icon">💕</div>
+                <h3>First I Love You</h3>
+                <div class="calc-date">01/09/2025</div>
+                <div class="calc-result" id="first-love-days">Loading...</div>
+                <button class="calc-btn" onclick="calculateDays('01/09/2025')">
+                    Calculate Days
+                </button>
+            </div>
+            
+            <div class="calc-card">
+                <div class="calc-icon">💌</div>
+                <h3>Confession</h3>
+                <div class="calc-date">07/09/2025</div>
+                <div class="calc-result" id="confession-days">Loading...</div>
+                <button class="calc-btn" onclick="calculateDays('07/09/2025')">
+                    Calculate Days
+                </button>
+            </div>
+        </div>
+        
+        <div class="next-milestone">
+            <h3><i class="fas fa-flag-checkered"></i> Next Milestone</h3>
+            <div class="milestone-card">
+                <div class="milestone-icon">🎂</div>
+                <div class="milestone-info">
+                    <h4>1 Year Anniversary</h4>
+                    <p>July 22, 2026</p>
+                    <div class="countdown-small" id="year-countdown">Loading...</div>
+                </div>
+                <button class="milestone-btn" onclick="addToCalendar()">
+                    <i class="fas fa-calendar-plus"></i> Remind Me
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery with Dates -->
+    <section id="memories" class="photo-gallery">
+        <div class="section-header">
+            <h2><i class="fas fa-images"></i> Memories Through Time</h2>
+            <p>Our photos with their special dates</p>
+        </div>
+        
+        <div class="gallery-container">
+            <div class="photo-item" data-date="22/07/2025">
+                <div class="photo-frame">
+                    <img src="photo1.jpg" alt="Our beginning" class="memory-photo">
+                    <div class="photo-date">
+                        <i class="fas fa-calendar-day"></i> July 22, 2025
+                    </div>
+                </div>
+                <div class="photo-description">
+                    <h3>The Beginning</h3>
+                    <p>From our first conversation to now</p>
+                    <div class="photo-stats">
+                        <span><i class="fas fa-heart"></i> Day 1 of us</span>
+                        <span><i class="fas fa-clock"></i> 6 months ago</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" data-date="17/12/2025">
+                <div class="photo-frame">
+                    <img src="photo2.jpg" alt="First meet" class="memory-photo">
+                    <div class="photo-date">
+                        <i class="fas fa-calendar-day"></i> December 17, 2025
+                    </div>
+                </div>
+                <div class="photo-description">
+                    <h3>Meeting You</h3>
+                    <p>The day our virtual connection became real</p>
+                    <div class="photo-stats">
+                        <span><i class="fas fa-hug"></i> First hug</span>
+                        <span><i class="fas fa-smile"></i> That smile</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="photo-item" data-date="07/09/2025">
+                <div class="photo-frame">
+                    <img src="photo3.jpg" alt="Our love" class="memory-photo">
+                    <div class="photo-date">
+                        <i class="fas fa-calendar-day"></i> September 7, 2025
+                    </div>
+                </div>
+                <div class="photo-description">
+                    <h3>Officially Us</h3>
+                    <p>When we made it official and promised forever</p>
+                    <div class="photo-stats">
+                        <span><i class="fas fa-ring"></i> Committed</span>
+                        <span><i class="fas fa-infinity"></i> Forever</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="timeline-visual">
+            <h3><i class="fas fa-timeline"></i> Visual Timeline</h3>
+            <div class="visual-timeline">
+                <div class="timeline-point" style="left: 0%;" data-date="22/07">
+                    <div class="point"></div>
+                    <div class="point-label">First Talk</div>
+                </div>
+                <div class="timeline-point" style="left: 33%;" data-date="17/12">
+                    <div class="point"></div>
+                    <div class="point-label">First Meet</div>
+                </div>
+                <div class="timeline-point" style="left: 66%;" data-date="07/09">
+                    <div class="point"></div>
+                    <div class="point-label">Confession</div>
+                </div>
+                <div class="timeline-point today-point" style="left: 100%;" data-date="Today">
+                    <div class="point"></div>
+                    <div class="point-label">6 Months!</div>
+                </div>
+                <div class="timeline-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Jar -->
+    <section class="memory-jar">
+        <div class="section-header">
+            <h2><i class="fas fa-jar"></i> Our Memory Jar</h2>
+            <p>Add new memories to our collection</p>
+        </div>
+        
+        <div class="jar-container">
+            <div class="jar">
+                <div class="jar-top"></div>
+                <div class="jar-glass">
+                    <div class="memories-inside" id="memories-inside">
+                        <div class="memory-note" style="left: 10%; top: 20%;">First talk 💬</div>
+                        <div class="memory-note" style="left: 30%; top: 40%;">First meet 👫</div>
+                        <div class="memory-note" style="left: 50%; top: 30%;">I love you 💕</div>
+                        <div class="memory-note" style="left: 70%; top: 50%;">6 months! 🎉</div>
+                    </div>
+                </div>
+                <div class="jar-base"></div>
+            </div>
+            
+            <div class="add-memory">
+                <h3>Add a New Memory</h3>
+                <div class="memory-form">
+                    <input type="text" id="memory-date" placeholder="Date (e.g., 25/01/2026)" value="25/01/2026">
+                    <textarea id="memory-text" placeholder="Describe this memory..."></textarea>
+                    <button onclick="addMemoryToJar()">
+                        <i class="fas fa-plus-circle"></i> Add to Jar
+                    </button>
+                </div>
+                <div class="memory-stats">
+                    <div class="stat">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Memories</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Months</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">More to come</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Anniversary Info -->
+    <footer class="anniversary-footer">
+        <div class="footer-content">
+            <div class="anniversary-info">
+                <div class="anniversary-card">
+                    <div class="anniversary-icon">💖</div>
+                    <div class="anniversary-details">
+                        <h3>Our 6 Month Anniversary</h3>
+                        <p>Celebrating 180 days of love since July 22, 2025</p>
+                        <div class="anniversary-dates">
+                            <div class="date-item">
+                                <span class="date-label">Started:</span>
+                                <span class="date-value">22/07/2025</span>
+                            </div>
+                            <div class="date-item">
+                                <span class="date-label">Today:</span>
+                                <span class="date-value" id="today-date">Loading...</span>
+                            </div>
+                            <div class="date-item">
+                                <span class="date-label">1 Year:</span>
+                                <span class="date-value">22/07/2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-controls">
+                <button id="print-timeline" class="footer-btn">
+                    <i class="fas fa-print"></i> Print Timeline
+                </button>
+                <button id="save-memories" class="footer-btn">
+                    <i class="fas fa-save"></i> Save Memories
+                </button>
+                <button id="share-anniversary" class="footer-btn">
+                    <i class="fas fa-share-alt"></i> Share Our Story
+                </button>
+            </div>
+            
+            <div class="love-message">
+                <p>Every date with you is my favorite date. Here's to all the dates we've shared and all the ones still to come.</p>
+                <div class="signature">
+                    Made with <i class="fas fa-heart heartbeat"></i> for you
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Date Details Modal -->
+    <div id="date-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-date"></div>
+            <h2 id="modal-title"></h2>
+            <div id="modal-details"></div>
+            <div class="modal-actions">
+                <button onclick="setReminder()"><i class="fas fa-bell"></i> Remind Me</button>
+                <button onclick="shareDate()"><i class="fas fa-share"></i> Share</button>
+                <button onclick="addToFavorites()"><i class="fas fa-star"></i> Favorite</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
